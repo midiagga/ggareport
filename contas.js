@@ -3,7 +3,7 @@
    Não esqueça a vírgula no fim de cada linha.
    Este arquivo pode ser lido por qualquer pessoa: não use aqui uma senha que você usa em outro lugar. */
 window.CONTAS = [
-  { nome: 'Pethra', usuario: 'mediagga', senha: 'midiapethra' },
-  { nome: 'Ricardo', usuario: 'ricardogga', senha: 'relacionamentoricardo' },
-  { nome: 'Matheus', usuario: 'matheusgga', senha: 'videomatheus' },
+  { nome: 'Pethra', usuario: 'mediagga', senha: 'mediapethra' },
+  { nome: 'Ricardo', usuario: 'partnersgga', senha: 'partnersricardo' },
+  { nome: 'Matheus', usuario: 'videogga', senha: 'videomatheus' },
 ];
